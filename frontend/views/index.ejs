@@ -1,0 +1,63 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Hello from the frontend!</p>
+
+</body>
+
+<style>
+    body{
+        background-color: black;
+        font-family: Arial, sans-serif;
+        color: yellow;
+    }
+</style>
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title || "My App" %></title>
+  <link rel="stylesheet" href="/public/styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Welcome to <%= appName || "My Application" %></h1>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <% if (message) { %>
+      <p class="message"><%= message %></p>
+    <% } else { %>
+      <p>No message available.</p>
+    <% } %>
+
+    <!-- Example list rendering -->
+    <% if (items && items.length > 0) { %>
+      <ul>
+        <% items.forEach(item => { %>
+          <li><%= item %></li>
+        <% }) %>
+      </ul>
+    <% } else { %>
+      <p>No items to display.</p>
+    <% } %>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; <%= new Date().getFullYear() %> <%= appName || "My Application" %></p>
+  </footer>
+</body>
+</html>
